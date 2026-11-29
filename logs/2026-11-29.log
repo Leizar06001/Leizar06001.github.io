@@ -1,0 +1,15 @@
+=== Veille 2026-11-29 : 2026-11-29T03:30:01+01:00 ===
+Mise à jour terminée pour le **2026-11-29** (dimanche, jour calme).
+
+**Bilan :** aucun fait matériel dans les 48 h → toutes les probabilités inchangées (0 modifiée, 0 nouvelle, 25 stables, tendance `flat`).
+
+**`state.json`**
+- `last_updated` → `2026-11-29`
+- `today_summary.trend_label` → `Jour calme (dimanche)` (21 car.)
+- `sources_today` remplacé par 2 sources de suivi (`affects: []`) : Chat Control (Coreper le 2 déc. / trilogue le 8 déc. — dates et document divulgué, pas de fait matériel) et balayage des autres domaines (euro numérique, COP31, IA/CJUE, EUDI, crypto/AMLA, quantique, énergie, Digital Omnibus, plateformes)
+- JSON revalidé (strictement valide, 25 signaux)
+
+**`changelog.md`** : nouvelle entrée en tête `## 2026-11-29 — 0 modifiée, 0 nouvelle` (3 puces).
+
+Les seuls développements sont des **jalons de procédure à venir** (déjà intégrés) : les trilogues décisifs de décembre sur Chat Control (8 déc.) et l'euro numérique (3 et 16 déc.) — à resuivre, car ce sont les prochaines échéances susceptibles de porter un fait déclencheur.
+OK · édition 2026-11-29 · 88 éditions au total

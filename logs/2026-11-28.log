@@ -13,3 +13,16 @@ Modifs apportées, et rien d'autre :
 - `state.json` : `last_updated` → 2026-11-28, `trend_label` → « COP31 s'effondre sans accord sur les fossiles ; cotes inchangées » (64 car.), `sources_today` entièrement remplacé (3 sources). JSON revalidé (25 signaux, 3 sources).
 - `changelog.md` : nouvelle entête en tête avec 3 puces sourcées.
 OK · édition 2026-11-28 · 87 éditions au total
+[main 28a274b] veille 2026-11-28
+ 14 files changed, 634 insertions(+), 27 deletions(-)
+ create mode 100644 logs/2026-11-22.log
+ create mode 100644 logs/2026-11-23.log
+ create mode 100644 logs/2026-11-24.log
+ create mode 100644 logs/2026-11-25.log
+ create mode 100644 logs/2026-11-26.log
+ create mode 100644 logs/2026-11-27.log
+ create mode 100644 logs/2026-11-28.log
+ create mode 100644 posts/veille-2026-11-28.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   fcc9025..28a274b  main -> main
+Publié.
