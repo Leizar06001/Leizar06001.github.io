@@ -7,7 +7,7 @@
     "delta_cap": 5,
     "history_window": 30
   },
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "today_summary": {
     "changed": 0,
     "new": 0,
@@ -15,7 +15,7 @@
     "down": 0,
     "stable": 25,
     "trend": "flat",
-    "trend_label": "Jour calme (dimanche)"
+    "trend_label": "Jour calme (lundi)"
   },
   "signals": [
     {
@@ -534,20 +534,20 @@
   "sources_today": [
     {
       "id": "src-1",
-      "name": "Surveillance — Chat Control / CSAR 2.0 : cap sur le Coreper du 2 décembre et le 7e trilogue du 8 décembre (procédure, pas d'impact)",
-      "date": "2026-11-29",
-      "url": "https://www.patrick-breyer.de/en/posts/chat-control/",
-      "title": "Chat Control : examen d'un mandat de négociation au Coreper le 2 décembre, trilogue politique le 8 décembre, position allemande toujours conditionnelle (suivi, pas d'impact)",
-      "summary": "Suivi de procédure sans impact. Aucun accord sur CSAR 2.0 ; selon un document du Conseil récemment divulgué, la présidence irlandaise vise l'examen d'un mandat de négociation au Coreper le 2 décembre puis un trilogue politique le 8 décembre, présenté comme ultime tentative de conclure. L'Allemagne — sans laquelle il n'existe pas de minorité de blocage au Conseil (~18,5 % de la population) — resterait indécise : elle souhaiterait élargir le « scan volontaire » aux contenus inconnus et au grooming et n'accepterait un périmètre restreint des ordres de détection qu'en contrepartie. La dérogation « scan volontaire » (Règl. UE 2026/1881), déjà cotée, demeure en vigueur jusqu'au 3 avril 2028 en excluant le chiffrement de bout en bout. Des dates de réunion et un document de positionnement divulgué ne sont pas un fait matériel (ni vote, ni texte adopté) ⇒ chat-control inchangé ; e-Evidence applicable depuis le 18 août (aucun fait nouveau).",
+      "name": "Surveillance — Chat Control / CSAR 2.0 : le Conseil tente de hausser le niveau politique avant le Coreper du 2 décembre et le trilogue du 8 décembre (procédure, pas d'impact)",
+      "date": "2026-11-26",
+      "url": "https://www.heise.de/en/news/Chat-control-Council-seeks-to-bypass-EU-lawmakers-on-mass-surveillance-11538195.html",
+      "title": "Chat Control : la présidence irlandaise veut porter la négociation au niveau des chefs de groupes politiques, Coreper le 2 décembre et trilogue le 8 décembre (suivi, pas d'impact)",
+      "summary": "Suivi de procédure sans impact. Toujours aucun accord sur CSAR 2.0. La présidence irlandaise entendrait porter les discussions à un niveau politique plus élevé en associant directement les chefs des groupes politiques du Parlement, démarche critiquée par les organisations de défense des libertés comme un contournement des rapporteurs fictifs, qui ne soutiennent pas les compromis passés avec le rapporteur Zarzalejos. Le calendrier annoncé reste inchangé : examen d'un mandat de négociation au Coreper le 2 décembre, puis trilogue politique le 8 décembre, présenté comme ultime tentative de conclure avant la fin de la présidence irlandaise (31 décembre 2026) ; à défaut, le dossier passerait à la Lituanie en janvier 2027. Le mandat envisagé n'autoriserait des recherches ciblées que sur autorisation judiciaire et pour du matériel pédocriminel déjà connu, la détection obligatoire chez les fournisseurs restant le point dur. La dérogation « scan volontaire » (Règl. UE 2026/1881), déjà cotée, demeure en vigueur jusqu'au 3 avril 2028 en excluant le chiffrement de bout en bout. Une stratégie de négociation, des dates de réunion à venir et un mandat non arrêté ne sont pas un fait matériel (ni vote, ni texte adopté) ⇒ chat-control inchangé ; e-Evidence applicable depuis le 18 août (aucun fait nouveau).",
       "affects": []
     },
     {
       "id": "src-2",
-      "name": "Balayage des autres domaines (monnaie/euro numérique, climat, IA/CJUE, identité, crypto, quantique, énergie, dérégulation, plateformes) — jour calme (dimanche)",
-      "date": "2026-11-29",
+      "name": "Balayage des autres domaines (monnaie/euro numérique, climat, IA/CJUE, identité, crypto, quantique, énergie, dérégulation, plateformes) — jour calme (lundi)",
+      "date": "2026-11-30",
       "url": "https://www.mnimarkets.com/articles/mni-digital-euro-on-track-for-approval-by-end-of-the-year-1782207707441",
       "title": "Balayage : aucun fait matériel nouveau sur les autres signaux dans les dernières 48 h",
-      "summary": "Jour calme (dimanche), suivi de procédure sans impact. Monnaie/euro numérique : après l'échec du trilogue des 18-19 novembre, toujours aucun accord provisoire ; Parlement et Conseil visent de nouvelles réunions en décembre (trilogues des 3 et 16 décembre évoqués) pour conclure avant la fin de la présidence irlandaise, objectif d'adoption avant fin 2026 (lancement BCE visé vers 2029) ; points durs inchangés (frais aux commerçants, plafond de détention ~1 500–3 000 € et autorité de fixation, personnes morales, personnes sous sanctions) ⇒ euro-num-reglement / euro-num-emission inchangés, à resuivre. Climat : COP31 close le 22 novembre sans accord de couverture ni feuille de route fossiles (dossiers renvoyés à la COP32, Addis-Abeba 2027), issue déjà intégrée ⇒ climat-15 inchangé. IA : AI Act applicable depuis le 2 août, aucune décision ni sanction, aucun arrêt CJUE (aff. C-661/24 Académie Fiscale en délibéré depuis l'avis de l'avocat général du 3 septembre) ⇒ ai-act-haut-risque inchangé. Identité/EUDI : échéance du 24 décembre 2026 pour au moins un portefeuille par État, déploiement inégal (portefeuille allemand décalé au 2 janvier 2027), aucun acte nouveau. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés, lignes directrices AMLA sur les wallets auto-hébergés dues le 10 juillet 2027, aucun projet publié. Quantique : jalons incrémentaux (Quantinuum Helios à 99,9995 % de fidélité logique le 19 octobre, Infleqtion ~30 qubits logiques), aucun calculateur au seuil cryptographiquement pertinent. Énergie/compute : dossier PJM EL26-67 (grandes charges flexibles, co-location), procédure, signal non coté. Dérégulation/Digital Omnibus : volet IA adopté (Règl. UE 2026/1744), volet données/RGPD — mandat du Conseil du 21 octobre — en attente de la position du Parlement (~1 840 amendements) avant trilogue ⇒ defence-omnibus inchangé. Plateformes : enquête DSA X/Grok de janvier toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.) déjà connues ⇒ cotes inchangées.",
+      "summary": "Jour calme (lundi), suivi de procédure sans impact. Monnaie/euro numérique : après l'échec du trilogue des 18-19 novembre, toujours aucun accord provisoire ni plafond de détention arrêté (~1 500–3 000 € encore une estimation de presse) ; Parlement et Conseil visent de nouvelles réunions en décembre (trilogues des 3 et 16 décembre évoqués) pour conclure avant la fin de la présidence irlandaise, objectif d'adoption avant fin 2026 (pilote BCE 2027, lancement visé vers 2029) ; points durs inchangés (frais aux commerçants, détention des personnes morales — quasi-interdiction côté Parlement vs renvoi à la BCE côté Conseil —, personnes sous sanctions) ⇒ euro-num-reglement / euro-num-emission inchangés, à resuivre. Climat : COP31 close le 22 novembre sans accord de couverture ni feuille de route fossiles (dossiers renvoyés à la COP32, Addis-Abeba 2027), issue déjà intégrée ⇒ climat-15 inchangé. IA : AI Act applicable depuis le 2 août, aucune décision ni sanction, aucun arrêt CJUE (aff. C-661/24 Académie Fiscale en délibéré depuis l'avis de l'avocat général du 3 septembre) ⇒ ai-act-haut-risque inchangé. Identité/EUDI : échéance du 24 décembre 2026 pour au moins un portefeuille par État, déploiement inégal (portefeuille allemand décalé au 2 janvier 2027), aucun acte d'exécution nouveau. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés, lignes directrices AMLA sur les wallets auto-hébergés dues le 10 juillet 2027, aucun projet publié. Quantique : jalons incrémentaux et feuilles de route (Alice & Bob portant sa cible 2030 à 200 qubits logiques le 18 novembre, estimations de ressources RSA-2048 revues à la baisse), aucun calculateur au seuil cryptographiquement pertinent. Énergie/compute : dossier PJM EL26-67 (grandes charges flexibles, co-location), procédure, signal non coté. Dérégulation/Digital Omnibus : volet IA adopté (Règl. UE 2026/1744), volet données/RGPD — mandat du Conseil du 21 octobre — toujours en attente de la position du Parlement (~1 840 amendements) avant trilogue ⇒ defence-omnibus inchangé. Plateformes : enquête DSA X/Grok de janvier toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.) déjà connues ⇒ cotes inchangées.",
       "affects": []
     }
   ]
