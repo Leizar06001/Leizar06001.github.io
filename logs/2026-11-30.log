@@ -13,3 +13,10 @@ Aucun **fait déclencheur matériel** (vote, texte publié, décision de justice
 - `state.json` : `last_updated` → `2026-11-30` ; `today_summary.trend_label` → « Jour calme (lundi) » (18 car., changed/new/up/down = 0, stable = 25, trend = flat) ; `sources_today` entièrement remplacé par 2 sources du jour (`affects: []`, suivi sans impact). JSON validé.
 - `changelog.md` : nouvelle entrée en tête `## 2026-11-30 — 0 modifiée, 0 nouvelle` avec 3 puces sourcées (Heise, MNI).
 OK · édition 2026-11-30 · 89 éditions au total
+[main 55e829a] veille 2026-11-30
+ 8 files changed, 604 insertions(+), 20 deletions(-)
+ create mode 100644 logs/2026-11-30.log
+ create mode 100644 posts/veille-2026-11-30.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   f5717c8..55e829a  main -> main
+Publié.

@@ -1,0 +1,11 @@
+=== Veille 2026-12-01 : 2026-12-01T03:30:01+01:00 ===
+Done. Summary of today's veille update (2026-12-01, mardi — jour calme) :
+
+- **Aucun fait matériel** dans les 48 h sur les 10 domaines → **toutes les probabilités inchangées** (0 modifiée, 0 nouvelle). Les échéances suivies sont **imminentes mais non franchies** : Chat Control/CSAR 2.0 — Coreper le 2 décembre (demain), trilogue politique visé le 8 décembre ; euro numérique — toujours sans accord après l'échec des 18-19 novembre, trilogues des 3 et 16 décembre évoqués. Le reste (IA/CJUE, EUDI, AMLR, quantique, énergie/PJM, Digital Omnibus, DSA X/Grok, COP31) demeure procédural ou déjà intégré.
+
+**`state.json`** : `last_updated` → `2026-12-01` ; `today_summary` → `trend: flat`, `trend_label: "Jour calme (mardi)"`, stable 25 ; `sources_today` remplacé par 2 sources du jour (`affects: []`, suivi de procédure). JSON revalidé (25 signaux, 2 sources).
+
+**`changelog.md`** : entrée `## 2026-12-01 — 0 modifiée, 0 nouvelle` ajoutée en tête (jour calme + Chat Control à la veille du Coreper + balayage des autres domaines, sources Heise et MNI).
+
+Aucun autre fichier touché.
+OK · édition 2026-12-01 · 90 éditions au total
