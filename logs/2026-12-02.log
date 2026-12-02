@@ -1,0 +1,13 @@
+=== Veille 2026-12-02 : 2026-12-02T03:30:01+01:00 ===
+Both files updated and the JSON validated. Summary of today's run (2026-12-02, mercredi) :
+
+**Verdict : jour calme — aucune cote modifiée, aucun signal nouveau.**
+
+Le seul événement notable était programmé pour aujourd'hui : le **Coreper devait endosser un mandat de négociation du Conseil sur Chat Control/CSAR 2.0** (doc 16388/26), avant le 7e trilogue — possiblement final — du 8 décembre. J'ai cherché l'issue sur plusieurs sources (presse spécialisée, trackers neutres, ONG) : **aucune ne confirme encore que le Coreper a effectivement adopté le mandat ni le détail du texte voté**. Conformément aux garde-fous (prob modifiée seulement sur fait matériel *vérifié et sourcé*), une réunion à l'agenda et un mandat non confirmé ne constituent pas un fait matériel → `chat-control` laissé inchangé (prob 40), à resuivre dès confirmation de l'issue du Coreper et du trilogue du 8 décembre.
+
+Tous les autres domaines sont calmes : euro numérique (trilogues 3 et 16 décembre à venir, pas d'accord), Digital Omnibus (volet RGPD toujours pré-trilogue), EUDI (échéance 24 décembre, rien de nouveau), climat/COP31 (issue déjà intégrée), IA (aucun arrêt CJUE nouveau), crypto, quantique, énergie, plateformes — aucun fait matériel dans les 48 h.
+
+Modifications apportées, et rien d'autre :
+- `state.json` : `last_updated` → 2026-12-02 ; `trend_label` → « Jour calme (mercredi) » ; `sources_today` entièrement remplacé (src-1 Chat Control/Coreper, src-2 balayage), les deux en `affects: []`. JSON validé (25 signaux, probabilités intactes).
+- `changelog.md` : nouvelle entête `## 2026-12-02 — 0 modifiée, 0 nouvelle` + trois puces en tête de fichier.
+OK · édition 2026-12-02 · 91 éditions au total
