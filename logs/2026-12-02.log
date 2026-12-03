@@ -11,3 +11,10 @@ Modifications apportées, et rien d'autre :
 - `state.json` : `last_updated` → 2026-12-02 ; `trend_label` → « Jour calme (mercredi) » ; `sources_today` entièrement remplacé (src-1 Chat Control/Coreper, src-2 balayage), les deux en `affects: []`. JSON validé (25 signaux, probabilités intactes).
 - `changelog.md` : nouvelle entête `## 2026-12-02 — 0 modifiée, 0 nouvelle` + trois puces en tête de fichier.
 OK · édition 2026-12-02 · 91 éditions au total
+[main 5f6d2b2] veille 2026-12-02
+ 8 files changed, 602 insertions(+), 20 deletions(-)
+ create mode 100644 logs/2026-12-02.log
+ create mode 100644 posts/veille-2026-12-02.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   45022bc..5f6d2b2  main -> main
+Publié.

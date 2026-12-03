@@ -1,0 +1,16 @@
+=== Veille 2026-12-03 : 2026-12-03T03:30:01+01:00 ===
+Done. Both files updated for **2026-12-03** (jeudi).
+
+**Résultat : jour calme — 0 signal modifié, 0 nouveau.** Aucun fait matériel confirmé dans les dernières 48 h, donc toutes les probabilités restent ancrées sur la veille (garde-fou respecté).
+
+Ce qui a été tracé, sans impact sur les cotes :
+- **Chat Control / CSAR 2.0** : le Coreper du 2 décembre devait endosser un nouveau mandat du Conseil (doc 16388/26), préalable au 7e trilogue — possiblement final — du 8 décembre. **Aucune source accessible ne confirme l'issue du Coreper ni le texte endossé** ; l'Allemagne reste le vote pivot. Élément frais du jour : une lettre ouverte de **plus de 600 scientifiques** (629 au 1er déc.) — tribune d'experts, pas un fait matériel. ⇒ `chat-control` inchangé (40).
+- **Euro numérique** : trilogue visé ce 3 décembre (issue non connue) puis 16 décembre ; toujours aucun accord ni plafond arrêté. ⇒ inchangés.
+- **Balayage** EUDI (échéance 24 déc.), Digital Omnibus, IA/CJUE, crypto, quantique, énergie, climat, plateformes : pas de fait matériel ⇒ cotes inchangées.
+
+Changements apportés :
+- `state.json` : `last_updated` → 2026-12-03 ; `today_summary` (stable 25, trend flat, `trend_label` « Jour calme (jeudi) », 18 car.) ; `sources_today` entièrement remplacé (2 sources datées du jour, `affects: []`). JSON revalidé, 25 signaux intacts.
+- `changelog.md` : nouvelle entête `## 2026-12-03 — 0 modifiée, 0 nouvelle` + 3 puces sourcées en tête.
+
+Je n'ai touché à aucun autre fichier.
+OK · édition 2026-12-03 · 92 éditions au total
