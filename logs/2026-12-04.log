@@ -1,0 +1,18 @@
+=== Veille 2026-12-04 : 2026-12-04T03:30:01+01:00 ===
+Both files are updated. The task is complete. Let me give a brief summary of what I did.
+
+## Récapitulatif — veille du 2026-12-04 (vendredi)
+
+**Résultat : jour calme, 0 signal modifié, 0 nouveau.** Aucun fait matériel confirmé dans les 48 h → toutes les probabilités inchangées (ancrage respecté, aucun mouvement non justifié).
+
+**Modifications apportées :**
+- `state.json` : `last_updated` → `2026-12-04` ; `trend_label` → « Jour calme (vendredi) » (21 car.) ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, paraphrasées). JSON validé.
+- `changelog.md` : entrée en tête `## 2026-12-04 — 0 modifiée, 0 nouvelle` avec 4 puces.
+
+**Ce que la veille a trouvé :**
+- **Monnaie** — seul vrai élément daté neuf : la **BCE a publié un rapport d'étape le 2 décembre** (source primaire, mais purement procédurale : ni plafond chiffré ni accord politique → aucun impact). Le trilogue visé le 3 décembre n'a aucune issue confirmée ; Lagarde parle d'accord « proche » (propos, pas un fait) ; prochain trilogue le 16 décembre.
+- **Surveillance** — l'issue du **Coreper Chat Control du 2 décembre reste non vérifiée** deux jours après (aucune source primaire ni Euractiv/Politico ne confirme l'endossement du mandat) ; trilogue possiblement final le 8 décembre ; la lettre de 629 scientifiques est une tribune, non un fait matériel → `chat-control` inchangé, à resuivre.
+- **Autres domaines** (EUDI, Digital Omnibus, IA/CJUE, crypto/AMLR, quantique, énergie, climat, plateformes) : rien de matériel → cotes inchangées.
+
+Je n'ai touché ni à `build.py`, ni à `style.css`, ni aux pages HTML.
+OK · édition 2026-12-04 · 93 éditions au total
