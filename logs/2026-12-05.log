@@ -1,0 +1,9 @@
+=== Veille 2026-12-05 : 2026-12-05T03:30:01+01:00 ===
+Done. Summary of today's update (2026-12-05, samedi) — **jour calme, 0 modifiée, 0 nouvelle** :
+
+- No confirmed material fact in any domain over the last 48 h → all probabilities left unchanged, anchored on the previous day's values.
+- **`state.json`**: `last_updated` → `2026-12-05`; `today_summary` recalculated (changed 0 / new 0 / up 0 / down 0 / stable 25, `trend: flat`, `trend_label` = « Jour calme (samedi) », 19 chars); `sources_today` fully replaced with 3 new entries (Chat Control, euro numérique, balayage), all paraphrased, all `affects: []`.
+- **`changelog.md`**: new `## 2026-12-05 — 0 modifiée, 0 nouvelle` block prepended, with the Chat Control Coreper/trilogue follow-up, the digital-euro trilogue status, and the procedural sweep of the other domains.
+
+Two files touched only; JSON validated as strictly well-formed. The two live files to resuivre: the **Chat Control** Coreper outcome + Dec 8 trilogue, and the **euro numérique** Dec 16 trilogue.
+OK · édition 2026-12-05 · 94 éditions au total
