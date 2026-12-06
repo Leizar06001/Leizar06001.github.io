@@ -1,0 +1,18 @@
+=== Veille 2026-12-06 : 2026-12-06T03:30:17+01:00 ===
+Mise à jour terminée pour le **2026-12-06** (dimanche).
+
+**Résultat : jour calme — 0 signal modifié, 0 nouveau, toutes les probabilités inchangées.**
+
+Aucun fait matériel confirmé dans les dernières 48 h sur l'ensemble des domaines :
+
+- **Chat Control / CSAR 2.0** — quatre jours après le Coreper du 2 décembre, la presse spécialisée (Heise, DWN) confirme que le mandat a été *débattu* mais que **le Conseil n'a communiqué aucune issue** : adoption, texte et majorité qualifiée restent non vérifiés. Le 7e trilogue (possiblement final) est confirmé le **8 décembre** — pas encore tenu. Un Coreper sans issue + une tribune de 629 scientifiques ≠ fait matériel. → inchangé.
+- **Euro numérique** — toujours aucun accord provisoire confirmé après le trilogue du 3 décembre ; dernier trilogue visé le 16 décembre. → inchangé.
+- **Quantique** — démonstration ~70 qubits logiques corrigés (début décembre), très en deçà du seuil cryptographique. → inchangé.
+- **EUDI, Digital Omnibus, IA/CJUE, crypto/AMLR, énergie/PJM, climat/COP31, plateformes X-Grok** — procédural uniquement, rien de neuf. → inchangés.
+
+**Éditions :**
+- `state.json` : `last_updated` → 2026-12-06 ; `today_summary` (stable 25, trend flat, « Jour calme (dimanche) », 21 car.) ; `sources_today` entièrement remplacé par 3 sources du jour (`affects: []`). JSON validé.
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-06 — 0 modifiée, 0 nouvelle` avec 4 puces sourcées.
+
+Rien d'autre n'a été touché.
+OK · édition 2026-12-06 · 95 éditions au total
