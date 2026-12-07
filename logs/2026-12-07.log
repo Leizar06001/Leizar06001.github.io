@@ -1,0 +1,14 @@
+=== Veille 2026-12-07 : 2026-12-07T03:30:01+01:00 ===
+Done. Summary of today's update (2026-12-07, lundi):
+
+**Verdict : jour calme, 0 signal modifié, 0 nouveau.** Le balayage des dix domaines n'a fait ressortir aucun **fait matériel confirmé** dans les 48 h — procédures en cours mais aucune issue vérifiée. Toutes les probabilités restent inchangées (ancrage respecté, `delta_cap` non sollicité).
+
+Points saillants tracés dans `sources_today` (tous `affects: []`) :
+- **Chat Control / CSAR 2.0** — à la veille (J-1) du 7e trilogue, possiblement final, visé le **8 décembre**. Cinq jours après le Coreper du 2 décembre, l'endossement d'un nouveau mandat du Conseil reste **non vérifié** (débat confirmé, aucune issue/majorité communiquée). Tribune des 629 scientifiques ≠ fait matériel ⇒ `chat-control` inchangé, à resuivre dès l'issue du trilogue.
+- **Euro numérique** — toujours aucun accord provisoire confirmé après le trilogue du 3 décembre (+ rapport d'étape BCE du 2 décembre, procédural) ; dernier trilogue visé le **16 décembre**. Points durs et calendrier inchangés ⇒ `euro-num-reglement` / `euro-num-emission` inchangés.
+- **Autres domaines** (EUDI, Digital Omnibus, AI Act/CJUE, AMLR, quantique, énergie/PJM, climat/COP31, plateformes DSA) — suivi de procédure sans impact, cotes inchangées.
+
+Finalisation : `last_updated = 2026-12-07`, `trend_label = "Jour calme (lundi)"` (flat, 25 stables), JSON validé, et une entrée ajoutée en tête de `changelog.md`. Aucun autre fichier touché.
+
+Prochain point de bascule potentiel : **le trilogue Chat Control de demain (8 décembre)** — à vérifier en priorité au prochain run.
+OK · édition 2026-12-07 · 96 éditions au total
