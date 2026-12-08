@@ -1,0 +1,15 @@
+=== Veille 2026-12-08 : 2026-12-08T03:30:01+01:00 ===
+Terminé. Voici le résumé de la mise à jour du **2026-12-08** (mardi) :
+
+**Aucun fait matériel confirmé** dans les 48 h → toutes les probabilités restent inchangées (0 modifiée, 0 nouvelle).
+
+**Point saillant du jour** : c'est le jour même du **7e trilogue Chat Control/CSAR 2.0** (visé le 8 décembre, présenté comme possiblement final avant la fin de la présidence irlandaise). Mais son issue n'est pas publiée, et six jours après le Coreper du 2 décembre aucune source primaire ou spécialisée ne confirme encore l'endossement d'un mandat du Conseil ni une majorité qualifiée → `chat-control` inchangé, à resuivre dès l'issue connue.
+
+**Autres suivis de procédure** : euro numérique toujours sans accord provisoire confirmé (dernier trilogue visé le 16 décembre, Lagarde parle d'accord « proche » = propos et non fait) ; EUDI à l'approche de l'échéance du 24 décembre (déploiement inégal, aucun acte nouveau) ; IA, crypto/AMLR, quantique, énergie, climat (COP31), plateformes sans nouveau fait matériel.
+
+**Modifications apportées :**
+- `state.json` : `last_updated` → `2026-12-08` ; `today_summary` (trend `flat`, `trend_label` « Jour calme (mardi) », 25 stables) ; `sources_today` entièrement remplacé par 3 sources datées du 08-12 (toutes `affects: []`, suivi de procédure). JSON validé.
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-08 — 0 modifiée, 0 nouvelle` avec 4 puces résumant le balayage et les sources.
+
+Je n'ai touché à aucun autre fichier.
+OK · édition 2026-12-08 · 97 éditions au total
