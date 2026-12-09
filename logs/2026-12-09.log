@@ -1,0 +1,17 @@
+=== Veille 2026-12-09 : 2026-12-09T03:30:01+01:00 ===
+Les deux fichiers sont mis à jour. Récapitulatif de la veille du **2026-12-09** :
+
+**Verdict : jour calme (mercredi) — 0 signal modifié, 0 nouveau. Toutes les probabilités inchangées.**
+
+Aucun fait matériel confirmé dans les 48 h sur l'ensemble des domaines :
+
+- **Chat Control / CSAR 2.0** — point le plus sensible : le 7e trilogue (possiblement final) était visé **hier (8 décembre)**, mais au lendemain **aucune source primaire ou spécialisée ne confirme son issue** — ni accord politique provisoire, ni échec/report documenté. Les moteurs (US-only) ne renvoient que des pages antérieures à l'événement, et la date exacte oscille même entre 8 et 9 décembre selon les relais. Conformément aux garde-fous, un trilogue sans issue vérifiée n'est **pas** un fait matériel ⇒ `chat-control` inchangé, **à resuivre en priorité** dès publication de l'issue.
+- **Euro numérique** : toujours aucun accord confirmé ; dernier trilogue visé le 16 décembre (à venir). Inchangé.
+- **EUDI, Digital Omnibus (volet données/RGPD), IA/AI Act/CJUE, crypto/AMLR, quantique, énergie/PJM, climat/COP31, plateformes/DSA-Grok** : rien de nouveau, suivi de procédure. Inchangés.
+
+Modifications apportées :
+- `state.json` : `last_updated` → `2026-12-09` ; `today_summary` → trend `flat`, `trend_label` « Jour calme (mercredi) », 25 stables ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, suivi de procédure). JSON validé.
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-09 — 0 modifiée, 0 nouvelle` avec 4 puces.
+
+Aucun autre fichier touché, comme demandé.
+OK · édition 2026-12-09 · 98 éditions au total
