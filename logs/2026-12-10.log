@@ -1,0 +1,13 @@
+=== Veille 2026-12-10 : 2026-12-10T03:30:01+01:00 ===
+Done. Both files updated, JSON validated.
+
+**Fait matériel du jour (jeudi 2026-12-10) :** l'échec confirmé du 7e trilogue Chat Control/CSAR 2.0 du 8 décembre, présenté comme possiblement final.
+
+- **`chat-control` : −3 (40 → 37)**, `prob_range` [32,46] → [30,43]. Mouvement baissier mais contenu (plafond ±5) : le Parlement tient sur le chiffrement de bout en bout et refuse le scan obligatoire/côté client, la négociation est renvoyée à 2027 ; dossier non enterré, Conseil toujours demandeur. Entrée ajoutée à `prob_history`, `last_change` et `status` mis à jour. Source : tracker Patrick Breyer, corroboré par BankInfoSecurity et CyberInsider.
+- **Tous les autres signaux inchangés** : euro numérique (dernier trilogue visé le 16 décembre, pas encore tenu → suivi de procédure), EUDI, Digital Omnibus, IA/CJUE, crypto/AMLR, quantique, énergie, climat, plateformes — aucun fait matériel.
+- `today_summary` : 1 modifiée, 0 nouvelle, 0 up / 1 down, 24 stable, `trend: down`, `trend_label` à 92 caractères.
+- `sources_today` entièrement remplacé (src-1 matériel `affects:[chat-control]` ; src-2 et src-3 suivi de procédure, `affects:[]`).
+- Ligne ajoutée en tête de `changelog.md`.
+
+Aucun autre fichier touché.
+OK · édition 2026-12-10 · 99 éditions au total

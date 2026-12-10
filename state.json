@@ -7,15 +7,15 @@
     "delta_cap": 5,
     "history_window": 30
   },
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "today_summary": {
-    "changed": 0,
+    "changed": 1,
     "new": 0,
     "up": 0,
-    "down": 0,
-    "stable": 25,
-    "trend": "flat",
-    "trend_label": "Jour calme (mercredi)"
+    "down": 1,
+    "stable": 24,
+    "trend": "down",
+    "trend_label": "Chat Control : le trilogue « final » du 8 déc. échoue, le Parlement tient sur le chiffrement"
   },
   "signals": [
     {
@@ -72,12 +72,12 @@
       "horizon": "T-0",
       "title": "Chat Control / CSAR — scan des messages",
       "when": "trilogue · automne 2026",
-      "status": "Dérogation « scan volontaire » (Chat Control 1.0) rétablie : le 9 juillet, le Parlement échoue à réunir la majorité absolue (314/361) pour rejeter la position de 2e lecture du Conseil ; le scan volontaire du CSAM redevient légal dans l'UE jusqu'en 2028, après son expiration en avril. Amendement exemptant le chiffrement de bout en bout renvoyé au Conseil (échéance ~9 oct.). CSAR 2.0 (scan obligatoire / client-side) toujours sans accord, négociations reprises sous présidence irlandaise à l'automne.",
+      "status": "7e trilogue du 8 décembre 2026 — présenté comme possiblement final — clos SANS accord : le Parlement européen maintient sa défense du chiffrement de bout en bout et son refus des ordres de détection obligatoires / du scan côté client, le Conseil cherchant à pérenniser le scan « volontaire » et une détection plus large ; les deux colégislateurs restent très éloignés. Faute de conclusion avant la fin de la présidence irlandaise (31 décembre), les négociations sont renvoyées à 2027. La dérogation « scan volontaire » (Règl. UE 2026/1881) reste en vigueur jusqu'au 3 avril 2028 et exclut le chiffrement de bout en bout. CSAR 2.0 (scan obligatoire / client-side) toujours sans accord.",
       "is_bascule": true,
-      "prob": 40,
+      "prob": 37,
       "prob_range": [
-        32,
-        46
+        30,
+        43
       ],
       "prob_history": [
         {
@@ -87,15 +87,19 @@
         {
           "date": "2026-07-10",
           "prob": 40
+        },
+        {
+          "date": "2026-12-10",
+          "prob": 37
         }
       ],
       "up": "réintroduction du scan obligatoire / client-side scanning sur messageries chiffrées.",
-      "down": "blocage parlementaire récurrent (3 reculs), opposition allemande, menace de départ de Signal.",
+      "down": "blocage parlementaire récurrent (trilogue « final » de déc. 2026 échoué), fermeté sur le chiffrement, opposition allemande, menace de départ de Signal.",
       "created": "2026-06-15",
       "last_change": {
-        "date": "2026-07-10",
-        "delta": 2,
-        "reason": "Fait matériel : le 9 juillet, le Parlement échoue à réunir la majorité absolue (314 voix pour le rejet, 47 sous le seuil de 361/720) contre la position de 2e lecture du Conseil ; faute de blocage, la dérogation « scan volontaire » du CSAM (Chat Control 1.0) redevient légale dans l'UE jusqu'en 2028, après son expiration en avril. L'architecture de scan, un temps caduque, est réactivée — mouvement haussier. Hausse contenue : il s'agit du régime volontaire, non du scan obligatoire / client-side visé par la bascule, et le Parlement a simultanément adopté une exemption explicite du chiffrement de bout en bout (renvoyée au Conseil, échéance ~9 oct.) ; le CSAR 2.0 reste sans accord.",
+        "date": "2026-12-10",
+        "delta": -3,
+        "reason": "Fait matériel : le 7e trilogue du 8 décembre 2026 sur le règlement CSA (« Chat Control 2.0 »), présenté comme la dernière tentative de conclure sous présidence irlandaise, s'est achevé SANS accord. Plusieurs sources spécialisées convergentes (Patrick Breyer, BankInfoSecurity, CyberInsider) : le Parlement européen a tenu sa ligne de défense du chiffrement de bout en bout et son refus des ordres de détection obligatoires / du scan côté client, tandis que le Conseil poussait la pérennisation du scan « volontaire » et une détection plus large — les deux institutions restant très éloignées. La fenêtre de conclusion sous présidence irlandaise (fin le 31 décembre) se referme, la négociation étant renvoyée à 2027. Mouvement baissier sur la bascule (réintroduction du scan obligatoire / client-side) : l'échec de l'étape décisive et la fermeté parlementaire sur le chiffrement confirment le scénario « down » (blocage parlementaire récurrent). Baisse contenue (−3, sous le plafond de 5) : le dossier n'est pas enterré, le Conseil reste demandeur et la négociation reprendra en 2027 ; la dérogation « scan volontaire » (Règl. UE 2026/1881), déjà cotée, demeure en vigueur jusqu'au 3 avril 2028 en excluant le chiffrement.",
         "sources": [
           "src-1"
         ]
@@ -534,29 +538,31 @@
   "sources_today": [
     {
       "id": "src-1",
-      "name": "Surveillance — Chat Control / CSAR 2.0, au lendemain du 7e trilogue (8 décembre), possiblement final : aucune issue confirmée (suivi de procédure, pas d'impact)",
-      "date": "2026-12-09",
-      "url": "https://brusselsrecord.com/chat-control-tracker/",
-      "title": "Chat Control : au lendemain du 7e trilogue (8 décembre), présenté comme possiblement final ; ni accord provisoire ni échec documenté confirmé par une source primaire ou spécialisée",
-      "summary": "Suivi de procédure sans impact. Le 7e trilogue — présenté comme possiblement final — était visé le 8 décembre (ultime tentative de conclure avant la fin de la présidence irlandaise le 31 décembre 2026, à défaut passage à la Lituanie). Le lendemain, aucune source primaire ni spécialisée consultée (Conseil, Parlement, Heise, netzpolitik, Patrick Breyer, EDRi) ne confirme l'issue de cette réunion : ni accord politique provisoire entre le Conseil et le Parlement, ni échec ou report documenté — les sources accessibles restent antérieures à l'événement et l'on relève même une incertitude sur la date exacte (8 ou 9 décembre selon les relais). Rappel du contexte non tranché : selon des documents fuités relayés antérieurement, le projet de mandat du Conseil pérenniserait le « scan volontaire » et permettrait à une autorité administrative (et non un juge) d'ordonner le scan de messages privés, en limitant les ordres de détection au matériel pédocriminel déjà connu ; l'Allemagne reste le vote pivot (sans elle, pas de minorité de blocage, posture « conditionnelle » non tranchée), l'Italie et la Pologne figurant parmi les opposants au scan généralisé ; la lettre ouverte de 629 scientifiques (34 pays, 1er décembre) demeure une tribune d'experts. Une issue de trilogue non vérifiée ne vaut pas fait matériel ⇒ chat-control inchangé, à resuivre en priorité dès la publication de l'issue du trilogue du 8 décembre. La dérogation « scan volontaire » (Règl. UE 2026/1881), déjà cotée, reste en vigueur jusqu'au 3 avril 2028 en excluant le chiffrement de bout en bout. e-Evidence applicable depuis le 18 août (aucun fait nouveau).",
-      "affects": []
+      "name": "Surveillance — Chat Control / CSAR 2.0 : le 7e trilogue du 8 décembre, présenté comme possiblement final, se clôt SANS accord (fait matériel, baissier)",
+      "date": "2026-12-10",
+      "url": "https://www.patrick-breyer.de/en/chat-control-2-0-trilogue-update-no-mass-scanning-deal-for-now-european-parliament-stands-firm-against-search-plans/",
+      "title": "Chat Control 2.0 : le trilogue « final » du 8 décembre échoue, le Parlement européen tient sa ligne sur le chiffrement de bout en bout",
+      "summary": "Fait matériel. Le 7e trilogue du 8 décembre 2026 sur le règlement CSA (« Chat Control 2.0 »), présenté comme la dernière tentative de conclure sous présidence irlandaise, s'est achevé SANS accord. Plusieurs sources spécialisées convergentes (Patrick Breyer, BankInfoSecurity, CyberInsider) : le Parlement européen a maintenu sa défense du chiffrement de bout en bout et son refus des ordres de détection obligatoires / du scan côté client, tandis que le Conseil cherchait à pérenniser le scan « volontaire » et une détection plus large — les deux colégislateurs restant très éloignés. Faute de conclusion avant la fin de la présidence irlandaise (31 décembre), la négociation est renvoyée à 2027. La dérogation « scan volontaire » (Règl. UE 2026/1881) reste en vigueur jusqu'au 3 avril 2028 et exclut le chiffrement de bout en bout ; l'Allemagne demeure le vote pivot. L'échec de cette étape décisive et la fermeté parlementaire confirment le scénario « down » de la bascule (réintroduction du scan obligatoire / client-side) ⇒ chat-control −3 (baisse contenue : dossier non enterré, Conseil toujours demandeur, reprise en 2027).",
+      "affects": [
+        "chat-control"
+      ]
     },
     {
       "id": "src-2",
       "name": "Monnaie — euro numérique : toujours aucun accord provisoire confirmé ; ultime trilogue visé le 16 décembre (suivi de procédure, pas d'impact)",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "url": "https://www.consilium.europa.eu/en/policies/digital-euro/timeline/",
       "title": "Euro numérique : négociations toujours ouvertes, un dernier trilogue visé le 16 décembre pour conclure avant la fin de la présidence irlandaise",
-      "summary": "Suivi de procédure sans impact. Après l'échec du trilogue des 18-19 novembre et le rapport d'étape procédural de la BCE du 2 décembre (poursuite de la construction de la plateforme technique, mise à jour du rulebook intérimaire, préparation d'un « bêta » sans cours légal), aucune source primaire ou spécialisée consultée ne confirme qu'un accord provisoire aurait été conclu ; la présidente Lagarde continue d'évoquer publiquement un accord « proche » (propos, non un fait), un dernier trilogue étant visé le 16 décembre pour tenter de conclure avant la fin de la présidence irlandaise (31 décembre), le sommet de la zone euro du 26 novembre ayant réaffirmé l'objectif d'un accord politique avant fin 2026. Les points durs restent inchangés : frais aux commerçants, autorité et niveau de fixation du plafond de détention (≈3 000 € demeure une hypothèse de modélisation BCE, absente des textes), détention des personnes morales, personnes sous sanctions ; le calendrier technique (pilote 2027, lancement visé vers 2029 sous réserve d'adoption de la loi en 2026) n'est pas modifié, le départ anticipé de Mme Lagarde (7 février 2027) n'étant pas censé le retarder selon la BCE. Un accord politique éventuel devrait encore être finalisé au niveau technique puis formellement approuvé par le Parlement et le Conseil. Des négociations qui se poursuivent sans conclusion vérifiée ne valent pas fait matériel ⇒ euro-num-reglement / euro-num-emission inchangés, à resuivre dès l'issue du trilogue du 16 décembre.",
+      "summary": "Suivi de procédure sans impact. Après l'échec du trilogue des 18-19 novembre et le rapport d'étape procédural de la BCE du 2 décembre, aucune source primaire ou spécialisée consultée ne confirme qu'un accord provisoire aurait été conclu ; la présidente Lagarde continue d'évoquer publiquement un accord « proche » (propos, non un fait), un dernier trilogue étant visé le 16 décembre pour tenter de conclure avant la fin de la présidence irlandaise (31 décembre), le sommet de la zone euro du 26 novembre ayant réaffirmé l'objectif d'un accord politique avant fin 2026. Les points durs restent inchangés : frais aux commerçants, autorité et niveau de fixation du plafond de détention (≈3 000 € demeure une hypothèse de modélisation BCE, absente des textes), détention des personnes morales, personnes sous sanctions ; le calendrier technique (pilote 2027, lancement visé vers 2029 sous réserve d'adoption de la loi en 2026) n'est pas modifié, le départ anticipé de Mme Lagarde (7 février 2027) n'étant pas censé le retarder selon la BCE. Des négociations qui se poursuivent sans conclusion vérifiée ne valent pas fait matériel ⇒ euro-num-reglement / euro-num-emission inchangés, à resuivre dès l'issue du trilogue du 16 décembre.",
       "affects": []
     },
     {
       "id": "src-3",
-      "name": "Balayage des autres domaines (identité/EUDI, Digital Omnibus, IA/CJUE, crypto, quantique, énergie, climat, plateformes) — jour calme (mercredi)",
-      "date": "2026-12-09",
+      "name": "Balayage des autres domaines (identité/EUDI, Digital Omnibus, IA/CJUE, crypto, quantique, énergie, climat, plateformes) — pas de fait matériel",
+      "date": "2026-12-10",
       "url": "https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package",
-      "title": "Balayage : aucun fait matériel nouveau sur les autres signaux dans les dernières 48 h",
-      "summary": "Jour calme (mercredi), suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 pour au moins un portefeuille par État désormais à environ deux semaines, déploiement inégal et aucun acte d'exécution nouveau (portefeuille allemand « d-you » décalé début 2027, moins d'un tiers des États jugés prêts selon l'observatoire du Politecnico di Milano) ⇒ eudi-wallet inchangé. Dérégulation/Digital Omnibus : volet IA adopté (Règl. UE 2026/1744), volet données/RGPD — mandat du Conseil du 21 octobre — toujours en attente de la position du Parlement (~1 840 amendements) avant trilogue, aucun vote ni trilogue calé ⇒ defence-omnibus inchangé. IA : AI Act applicable depuis le 2 août, aucune décision ni sanction, aucun arrêt CJUE nouveau sur l'AI Act (questions préjudicielles pendantes) ⇒ ai-act-haut-risque inchangé. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés, lignes directrices AMLA dues le 10 juillet 2027, projet final de normes techniques CDD du 30 septembre non encore contraignant, aucune ligne directrice CASP publiée ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (IBM/Université de Chicago ~70 qubits logiques enchaînés rapportés début décembre, Quantinuum Helios 8 qubits logiques encodés le 2 décembre), très en deçà du seuil cryptographiquement pertinent, aucun calculateur à ce seuil ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM (effacement prioritaire des grandes charges >50 MW en cas d'urgence réseau visé pour juin 2027, toujours en examen FERC), procédure, signal non coté. Climat : COP31 close le 22 novembre sans accord de couverture ni feuille de route fossiles (dossiers renvoyés à la COP32, Addis-Abeba 2027), issue déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok de janvier toujours en cours (pas de délai de clôture), amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.) déjà connues ⇒ cotes inchangées.",
+      "title": "Balayage : aucun autre fait matériel nouveau sur les autres signaux dans les dernières 48 h",
+      "summary": "Suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 (au moins un portefeuille par État) désormais à environ deux semaines, déploiement très inégal — moins d'un tiers des États jugés prêts selon l'observatoire du Politecnico di Milano, portefeuille allemand décalé début 2027 —, aucun acte d'exécution nouveau ⇒ eudi-wallet inchangé. Dérégulation/Digital Omnibus : volet IA adopté (Règl. UE 2026/1744), volet données/RGPD — mandat du Conseil du 21 octobre — toujours en attente de la position du Parlement (~1 840 amendements) avant trilogue, aucun vote ni trilogue calé ⇒ defence-omnibus inchangé. IA : AI Act applicable depuis le 2 août, aucune décision ni sanction, aucun arrêt CJUE nouveau sur l'AI Act (questions préjudicielles pendantes) ⇒ ai-act-haut-risque inchangé. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés, projet final de normes techniques CDD du 30 septembre non encore contraignant, aucune ligne directrice CASP publiée ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (IBM/Université de Chicago ~70 qubits logiques corrigés rapportés le 3 décembre, Quantinuum Helios 8 qubits logiques encodés le 2 décembre, machine Microsoft « Magne » annoncée pour début 2027), très en deçà du seuil cryptographiquement pertinent ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM (effacement prioritaire des grandes charges >50 MW en cas d'urgence réseau visé pour juin 2027, toujours en examen FERC), procédure, signal non coté. Climat : issue de la COP31 (close le 22 novembre sans accord de couverture ni feuille de route fossiles, dossiers renvoyés à la COP32, Addis-Abeba 2027) déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok de janvier toujours en cours (pas de délai de clôture), amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.), aucune nouvelle décision ⇒ cotes inchangées.",
       "affects": []
     }
   ]
