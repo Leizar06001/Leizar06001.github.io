@@ -1,0 +1,13 @@
+=== Veille 2026-12-12 : 2026-12-12T03:30:01+01:00 ===
+Done. Mise à jour du 2026-12-12 effectuée — **jour calme, aucune cote modifiée**.
+
+**`state.json`**
+- `last_updated` → `2026-12-12`.
+- `today_summary` : `changed 0, new 0, up 0, down 0, stable 25`, `trend: flat`, `trend_label: « Jour calme »` (10 caractères).
+- `sources_today` entièrement remplacé par 3 sources du jour, toutes `affects: []` (suivi de procédure) : Chat Control (échec du 8 déc. déjà intégré, pas de relance), euro numérique (ultime trilogue visé le 16 déc.), et le balayage des autres domaines.
+- Aucune `prob`, `prob_history` ni `last_change` touchée. JSON validé.
+
+**`changelog.md`** : entrée `## 2026-12-12 — 0 modifiée, 0 nouvelle` ajoutée en tête, avec 3 puces sourcées.
+
+Rappel méthodologique : l'échec du trilogue Chat Control du 8 décembre avait déjà été coté le 10 décembre (`chat-control` −3) ; il ne constitue donc pas un fait matériel *nouveau* aujourd'hui. Les prochains déclencheurs à surveiller en priorité : le trilogue euro numérique du **16 décembre** et l'échéance EUDI du **24 décembre**. Je n'ai touché ni à `build.py`, ni aux pages HTML, ni au `style.css`.
+OK · édition 2026-12-12 · 100 éditions au total
