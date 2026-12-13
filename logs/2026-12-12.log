@@ -11,3 +11,11 @@ Done. Mise à jour du 2026-12-12 effectuée — **jour calme, aucune cote modifi
 
 Rappel méthodologique : l'échec du trilogue Chat Control du 8 décembre avait déjà été coté le 10 décembre (`chat-control` −3) ; il ne constitue donc pas un fait matériel *nouveau* aujourd'hui. Les prochains déclencheurs à surveiller en priorité : le trilogue euro numérique du **16 décembre** et l'échéance EUDI du **24 décembre**. Je n'ai touché ni à `build.py`, ni aux pages HTML, ni au `style.css`.
 OK · édition 2026-12-12 · 100 éditions au total
+[main 530eb06] veille 2026-12-12
+ 9 files changed, 619 insertions(+), 29 deletions(-)
+ create mode 100644 logs/2026-12-11.log
+ create mode 100644 logs/2026-12-12.log
+ create mode 100644 posts/veille-2026-12-12.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   71724ac..530eb06  main -> main
+Publié.

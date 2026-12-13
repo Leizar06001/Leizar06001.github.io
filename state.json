@@ -7,15 +7,15 @@
     "delta_cap": 5,
     "history_window": 30
   },
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "today_summary": {
-    "changed": 0,
+    "changed": 1,
     "new": 0,
-    "up": 0,
+    "up": 1,
     "down": 0,
-    "stable": 25,
-    "trend": "flat",
-    "trend_label": "Jour calme"
+    "stable": 24,
+    "trend": "up",
+    "trend_label": "Euro numérique : accord provisoire UE sur le cadre législatif, émission vers 2029 plus probable"
   },
   "signals": [
     {
@@ -158,7 +158,7 @@
       "horizon": "T-0",
       "title": "Règlement euro numérique",
       "when": "adoption visée 2026",
-      "status": "Position du Parlement adoptée en plénière le 9 juillet 2026 (416 pour, 169 contre, 22 abstentions) ; trilogues ouverts avec la présidence irlandaise (Conseil) et la Commission, accord visé avant fin 2026.",
+      "status": "Accord politique provisoire trouvé le 10 décembre 2026 entre le Parlement et le Conseil (présidence irlandaise) sur le cadre législatif de l'euro numérique — volet central du paquet monnaie unique, aux côtés des règles pour les PSP des États membres hors zone euro et d'un règlement renforçant le cours légal / l'acceptation des espèces. Reste l'adoption formelle par les deux colégislateurs avant entrée en vigueur ; la décision d'émission revient ensuite à la BCE.",
       "is_bascule": false,
       "prob": null,
       "prob_range": null,
@@ -214,7 +214,7 @@
       "horizon": "T-1",
       "title": "Plafond cash 10 000 € (UE)",
       "when": "progressif",
-      "status": "FR / IT / ES déjà sous le seuil. Une sortie analogique qui se réduit.",
+      "status": "FR / IT / ES déjà sous le seuil. Une sortie analogique qui se réduit. Contre-courant : le paquet monnaie unique agréé le 10 décembre 2026 inclut un règlement renforçant le cours légal et l'acceptation obligatoire des espèces, présenté comme garantie de complémentarité avec l'euro numérique.",
       "is_bascule": false,
       "prob": null,
       "prob_range": null,
@@ -294,12 +294,12 @@
       "horizon": "T-2",
       "title": "Émission potentielle de l'euro numérique",
       "when": "~2029",
-      "status": "Conditionnée à l'adoption 2026. Position du Parlement adoptée en plénière le 9 juillet (416 pour, 169 contre, 22 abstentions) ; trilogues ouverts avec la présidence irlandaise. Pilote BCE 2027, lancement BCE visé au 1er janvier 2029.",
+      "status": "Accord politique provisoire trouvé le 10 décembre 2026 entre Parlement et Conseil sur le cadre législatif de l'euro numérique (paquet monnaie unique), sous réserve d'adoption formelle par les colégislateurs puis de la décision d'émission de la BCE. Le texte prévoit des fonctions en ligne et hors ligne, des garanties de vie privée (anonymat relatif des paiements hors ligne sous le plafond, BCE/BCN sans accès aux identités ; contrôles LCB-FT standard des PSP pour les paiements en ligne), une limite supérieure de détention fixée par les colégislateurs puis calibrée par la BCE (ordre de grandeur ~3 000 € évoqué par Mme Lagarde, non gravé dans le texte) et la gratuité des services de base. Pilote BCE 2027, lancement BCE visé vers 2029.",
       "is_bascule": true,
-      "prob": 59,
+      "prob": 62,
       "prob_range": [
-        50,
-        64
+        55,
+        68
       ],
       "prob_history": [
         {
@@ -317,17 +317,21 @@
         {
           "date": "2026-07-10",
           "prob": 59
+        },
+        {
+          "date": "2026-12-13",
+          "prob": 62
         }
       ],
       "up": "programmabilité / conditions activées (péremption, fléchage, restrictions d'usage).",
       "down": "garde-fous constitutionnels, résistance politique forte (usage comportemental P 10–25%).",
       "created": "2026-06-15",
       "last_change": {
-        "date": "2026-07-10",
-        "delta": 2,
-        "reason": "Fait matériel : la plénière du 9 juillet adopte formellement la position de négociation du Parlement (416 pour, 169 contre, 22 abstentions) et ouvre les trilogues avec la présidence irlandaise du Conseil ; la BCE réaffirme un lancement visé au 1er janvier 2029, précédé d'une phase d'expérimentation. L'étape plénière, jusqu'ici seulement attendue, est franchie avec une majorité nette, levant le risque d'objection résiduel et engageant réellement les trilogues. Hausse contenue : l'adoption ECON était déjà cotée (+3 le 24 juin), et les garde-fous vie privée / complémentarité du cash sont maintenus dans le mandat.",
+        "date": "2026-12-13",
+        "delta": 3,
+        "reason": "Fait matériel : accord politique provisoire trouvé le 10 décembre 2026 (nuit du 9 au 10, ≈02 h 30 à Bruxelles) entre le Parlement européen et le Conseil (présidence irlandaise) sur le cadre législatif de l'euro numérique — volet central du « paquet monnaie unique » —, confirmé par de nombreuses sources concordantes (The Next Web, europawire, The Paypers, Il Sole 24 Ore, Il Foglio, agences). Après l'échec du trilogue des 18-19 novembre et plusieurs rounds sans issue, les colégislateurs franchissent l'étape législative décisive : accord sur les paramètres clés (fonctions en ligne / hors ligne, garanties de vie privée, méthode de fixation du plafond de détention par les colégislateurs puis la BCE, gratuité des services de base). Ne restent que l'adoption formelle (Parlement + Conseil) et la décision d'émission propre à la BCE (pilote 2027, lancement visé vers 2029). Mouvement haussier sur la bascule « émission effective » : le principal risque législatif résiduel est levé, rendant la construction de l'infrastructure beaucoup plus probable. Hausse contenue (+3, sous le plafond de 5) car le texte agréé intègre précisément les garde-fous du scénario « down » (anonymat des paiements hors ligne, absence de programmabilité dans la loi, plafonds de détention, renforcement du statut du cash dans le même paquet), qui tempèrent la lecture « monnaie programmable de contrôle » ; il reste en outre l'adoption formelle et la décision autonome de la BCE.",
         "sources": [
-          "src-2"
+          "src-1"
         ]
       }
     },
@@ -538,29 +542,33 @@
   "sources_today": [
     {
       "id": "src-1",
-      "name": "Surveillance — Chat Control / CSAR 2.0 : au lendemain de l'échec du trilogue du 8 décembre (déjà intégré), négociation renvoyée à 2027, aucune relance (suivi de procédure, pas d'impact)",
-      "date": "2026-12-12",
-      "url": "https://cyberinsider.com/eu-chat-control-2-negotiations-end-without-agreement/",
-      "title": "Chat Control 2.0 : après l'échec du 7e trilogue du 8 décembre, la négociation est reportée à 2027 (Lituanie puis Grèce)",
-      "summary": "Suivi de procédure sans impact. L'échec du 7e trilogue du 8 décembre — Parlement ferme sur le chiffrement de bout en bout et le refus des ordres de détection obligatoires / du scan côté client, Conseil poussant un scan « volontaire » élargi — a déjà été intégré le 10 décembre (chat-control −3). Depuis, aucune relance : les sources spécialisées (CyberInsider, BankInfoSecurity) confirment qu'aucun accord sur le cœur du dossier n'est en vue ; la réunion du Conseil du 10 décembre censée examiner la suite n'a donné lieu à aucune issue publiée, et le mandat du Coreper du 2 décembre demeure non publié. Faute de conclusion avant la fin de la présidence irlandaise (31 décembre), la reprise reviendra à la Lituanie puis à la Grèce en 2027. La dérogation « scan volontaire » (Règl. UE 2026/1881) reste en vigueur jusqu'au 3 avril 2028 et exclut le chiffrement de bout en bout. Aucun fait matériel nouveau dans les dernières 48 h ⇒ chat-control inchangé.",
-      "affects": []
+      "name": "Monnaie — euro numérique : accord politique provisoire Parlement–Conseil le 10 décembre 2026 sur le cadre législatif (paquet monnaie unique)",
+      "date": "2026-12-10",
+      "url": "https://thenextweb.com/news/eu-digital-euro-legal-framework-agreement",
+      "title": "Euro numérique : accord provisoire Parlement–Conseil sur le cadre législatif, paiements de base gratuits et garanties pour le cash",
+      "summary": "Fait matériel. Dans la nuit du 9 au 10 décembre 2026, le Parlement européen et le Conseil (présidence irlandaise) ont trouvé un accord politique provisoire sur le cadre législatif de l'euro numérique, volet central du « paquet monnaie unique » (avec les règles pour les PSP des États hors zone euro et un règlement renforçant le cours légal / l'acceptation des espèces). Le texte prévoit des fonctions en ligne et hors ligne (paiements de pair à pair et en point de vente sans connexion), des garanties de vie privée (pour les paiements hors ligne sous le plafond, la BCE et les banques centrales nationales n'ont pas accès aux identités ; les paiements en ligne restent soumis aux contrôles LCB-FT standard du prestataire), une limite supérieure de détention dont les colégislateurs arrêtent le principe et que la BCE calibrera ensuite (l'ordre de grandeur ~3 000 € évoqué par Mme Lagarde n'étant pas gravé dans le texte), la gratuité des services de base et un plafonnement transitoire des frais sur les micropaiements jusqu'à 10 €, les commerçants disposant de 18 mois après le lancement pour accepter l'euro numérique en présentiel. Restent l'adoption formelle par les deux colégislateurs, puis la décision d'émission propre à la BCE (pilote 2027, lancement visé vers 2029). Accord confirmé par de nombreuses sources concordantes (The Next Web, europawire, The Paypers, Il Sole 24 Ore, Il Foglio, agences). ⇒ euro-num-emission +3 (59 → 62) ; euro-num-reglement et cash-cap : statut actualisé.",
+      "affects": [
+        "euro-num-reglement",
+        "euro-num-emission",
+        "cash-cap"
+      ]
     },
     {
       "id": "src-2",
-      "name": "Monnaie — euro numérique : toujours aucun accord provisoire confirmé ; ultime trilogue visé le 16 décembre (suivi de procédure, pas d'impact)",
-      "date": "2026-12-12",
-      "url": "https://www.consilium.europa.eu/en/policies/digital-euro/timeline/",
-      "title": "Euro numérique : négociations toujours ouvertes à quatre jours du dernier trilogue visé le 16 décembre",
-      "summary": "Suivi de procédure sans impact. À quatre jours du trilogue visé le 16 décembre — dernière tentative de conclure avant la fin de la présidence irlandaise (31 décembre) —, aucune source primaire ou spécialisée consultée ne confirme d'accord provisoire ; la présidente Lagarde continue d'évoquer publiquement un accord « proche » (propos, non un fait). Les points durs restent inchangés : frais aux commerçants, autorité et niveau de fixation du plafond de détention (≈3 000 € demeure une hypothèse de modélisation BCE, absente des textes), détention des personnes morales, personnes sous sanctions ; le calendrier technique (pilote 2027, lancement visé vers 2029 sous réserve d'adoption de la loi en 2026) n'est pas modifié, le départ anticipé de Mme Lagarde (7 février 2027) n'étant pas censé le retarder selon la BCE. Des négociations qui se poursuivent sans conclusion vérifiée ne valent pas fait matériel ⇒ euro-num-reglement / euro-num-emission inchangés, à resuivre dès l'issue du trilogue du 16 décembre.",
+      "name": "Surveillance — Chat Control / CSAR 2.0 : après l'échec du trilogue du 8 décembre (déjà intégré), aucune relance, dossier renvoyé à 2027 (suivi de procédure, pas d'impact)",
+      "date": "2026-12-13",
+      "url": "https://cryptobriefing.com/eu-chat-control-talks-end-without-deal/",
+      "title": "Chat Control 2.0 : les discussions se sont achevées sans accord, la dérogation au scan volontaire reste en vigueur jusqu'en 2028",
+      "summary": "Suivi de procédure sans impact. L'échec du 7e trilogue du 8 décembre — Parlement ferme sur le chiffrement de bout en bout et le refus des ordres de détection obligatoires / du scan côté client — a déjà été intégré le 10 décembre (chat-control −3, 40 → 37). Depuis, aucune relance : les sources spécialisées confirment qu'aucune réunion n'est attendue d'ici la fin 2026 et que le dossier passera à la présidence lituanienne (puis grecque) en 2027. La dérogation « scan volontaire » (Règl. UE 2026/1881) reste en vigueur jusqu'au 3 avril 2028 et exclut le chiffrement de bout en bout. Aucun fait matériel nouveau dans les dernières 48 h ⇒ chat-control inchangé.",
       "affects": []
     },
     {
       "id": "src-3",
-      "name": "Balayage des autres domaines (identité/EUDI, Digital Omnibus, IA/CJUE, crypto, quantique, énergie, climat, plateformes) — pas de fait matériel",
-      "date": "2026-12-12",
-      "url": "https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package",
+      "name": "Balayage des autres domaines (identité/EUDI, IA/Digital Omnibus, crypto, quantique, énergie, climat, plateformes) — pas de fait matériel",
+      "date": "2026-12-13",
+      "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
       "title": "Balayage : aucun autre fait matériel nouveau sur les autres signaux dans les dernières 48 h",
-      "summary": "Suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 (au moins un portefeuille par État) à moins de deux semaines, déploiement très inégal — moins d'un tiers des États jugés prêts selon l'observatoire du Politecnico di Milano, portefeuille allemand décalé début 2027 —, aucun acte d'exécution nouveau ⇒ eudi-wallet inchangé. Dérégulation/Digital Omnibus : volet IA adopté (Règl. UE 2026/1744), volet données/RGPD — mandat du Conseil du 21 octobre — toujours en attente de la position du Parlement (~1 840 amendements) avant trilogue, aucun vote ni trilogue calé ⇒ defence-omnibus inchangé. IA : AI Act applicable depuis le 2 août, aucune décision ni sanction, aucun arrêt CJUE nouveau sur l'AI Act (questions préjudicielles pendantes) ⇒ ai-act-haut-risque inchangé. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés, aucune ligne directrice AMLA (CDD / wallets auto-hébergés, dues le 10 juillet 2027) encore contraignante ou publiée ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (Quantinuum Helios ~8 qubits logiques encodés le 2 décembre, démonstrations de quelques dizaines de qubits logiques corrigés, « Magne » de Microsoft visé début 2027), très en deçà du seuil cryptographiquement pertinent ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM/FERC (registre des datacenters validé mi-octobre, plan d'effacement/curtailment rejeté, toujours en réexamen), procédure, signal non coté. Climat : aucune étude majeure ni décision nouvelle, issue de la COP31 (close le 22 novembre, dossiers renvoyés à la COP32, Addis-Abeba 2027) déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok de janvier toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.), aucune nouvelle décision ⇒ cotes inchangées.",
+      "summary": "Suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 (au moins un portefeuille gratuit par État) à moins de deux semaines, déploiement très inégal — moins d'un tiers des États jugés prêts selon l'observatoire du Politecnico di Milano, portefeuille allemand décalé début 2027 —, aucun acte d'exécution nouveau ⇒ eudi-wallet inchangé. IA / Digital Omnibus : le volet IA (Digital Omnibus on AI) est clos — adopté par le Parlement puis le Conseil fin juin, signé le 8 juillet, publié au JOUE le 24 juillet 2026 — avec de nouvelles interdictions applicables depuis le 2 décembre 2026 (apps de « nudification », génération de CSAM) ; le volet données / vie privée suit son propre parcours, sans vote ni trilogue nouveau ⇒ ai-act-haut-risque / defence-omnibus inchangés, aucun arrêt CJUE nouveau. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés ; lignes directrices AMLA attendues (projet sur le suivi continu, art. 26(5), en consultation) mais rien de contraignant ni spécifique aux wallets auto-hébergés ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (Quantinuum Helios ~8 qubits logiques le 2 décembre, IBM/UChicago ~70 qubits logiques enchaînés le 3 décembre, « Magne » de Microsoft visé début 2027), très en deçà du seuil cryptographiquement pertinent ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM/FERC (registre des grandes charges validé, plan d'effacement/curtailment rejeté et renvoyé pour révision), procédure, signal non coté. Climat : aucune étude majeure ni décision nouvelle, issue de la COP31 (close le 22 novembre) déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok (ouverte en janvier) toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.), aucune nouvelle décision ⇒ cotes inchangées.",
       "affects": []
     }
   ]

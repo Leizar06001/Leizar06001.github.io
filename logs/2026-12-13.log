@@ -1,0 +1,12 @@
+=== Veille 2026-12-13 : 2026-12-13T03:30:01+01:00 ===
+Mise à jour du 2026-12-13 terminée.
+
+**Fait matériel du jour — euro numérique.** Accord politique provisoire trouvé dans la nuit du 9 au 10 décembre entre le Parlement et le Conseil sur le cadre législatif (paquet monnaie unique), confirmé par de nombreuses sources concordantes. La veille précédente (12 déc.) le traitait encore comme non confirmé ; je l'ai donc enregistré aujourd'hui.
+
+- `euro-num-emission` : **59 → 62 (+3)**, `prob_range` [50,64] → [55,68], entrée ajoutée à `prob_history`, `last_change` au 2026-12-13. Hausse contenue sous le plafond (5) : l'étape législative décisive est franchie, mais le texte agréé intègre précisément les garde-fous du scénario « down » (anonymat des paiements hors ligne, pas de programmabilité dans la loi, plafonds de détention, cash protégé).
+- `euro-num-reglement` et `cash-cap` : statut actualisé (signaux non cotés, pas de delta).
+
+**Reste du balayage** (identité/EUDI, Chat Control, AI Act/Digital Omnibus, AMLR, quantique, énergie/PJM, climat, plateformes) : aucun fait matériel nouveau dans les 48 h → probabilités inchangées. L'échec du trilogue Chat Control du 8 décembre était déjà intégré (−3 le 10 déc.).
+
+`today_summary` : changed 1, up 1, stable 24, trend `up`, `trend_label` 95 car. `sources_today` entièrement remplacé (src-1 = euro numérique avec impact ; src-2 Chat Control et src-3 balayage en `affects: []`). JSON validé, 25 signaux, ligne ajoutée en tête du changelog.
+OK · édition 2026-12-13 · 101 éditions au total
