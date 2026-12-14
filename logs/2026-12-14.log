@@ -1,0 +1,10 @@
+=== Veille 2026-12-14 : 2026-12-14T03:30:01+01:00 ===
+Done. Summary of today's update (2026-12-14, dimanche):
+
+**Jour calme — aucun fait matériel déclencheur dans les 48 h.** Toutes les probabilités restent inchangées.
+
+- **`state.json`** : `last_updated` → `2026-12-14` ; `today_summary` recalculé (`changed: 0, new: 0, up: 0, down: 0, stable: 25, trend: flat, trend_label: "Jour calme"`) ; `sources_today` entièrement remplacé par 3 sources de suivi (`affects: []`) — euro numérique (accord du 10 déc. déjà intégré, adoption formelle encore à venir), Chat Control (échec du 8 déc. déjà intégré, renvoyé à 2027), et un balayage des autres domaines sans impact. Aucun signal, `prob`, `prob_history` ni `last_change` modifié. JSON validé.
+- **`changelog.md`** : nouvelle entrée en tête `## 2026-12-14 — 0 modifiée, 0 nouvelle` avec trois puces (jour calme, point euro numérique déjà intégré, suivi de procédure des autres domaines).
+
+Rien d'autre n'a été touché (ni `build.py`, ni `style.css`, ni les pages HTML).
+OK · édition 2026-12-14 · 102 éditions au total
