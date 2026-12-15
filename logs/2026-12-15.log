@@ -1,0 +1,11 @@
+=== Veille 2026-12-15 : 2026-12-15T03:30:01+01:00 ===
+Mise à jour terminée. **2026-12-15 — jour calme, 0 modifiée, 0 nouvelle.**
+
+Le balayage des dix domaines (identité, monnaie, surveillance, crypto, IA, quantique, énergie, géopolitique, climat, pouvoir/plateformes) n'a fait ressortir **aucun fait matériel nouveau** dans la fenêtre des 48 h. Les deux grands développements récents — l'accord provisoire sur l'euro numérique (10 déc., intégré le 13) et l'échec du trilogue Chat Control (8 déc., intégré le 10) — sont déjà pris en compte et n'ont connu aucune suite dans l'intervalle (euro numérique : finalisation juridique des textes encore en cours avant les votes formels ; Chat Control : dossier renvoyé à 2027).
+
+Éditions effectuées :
+- **`state.json`** : `last_updated` → `2026-12-15` ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, traçage du jour calme) ; probabilités, `prob_history` et `last_change` **inchangés** ; `today_summary` reste aux valeurs calmes (0/0/0/0, stable 25, `flat`, « Jour calme »). JSON vérifié valide (25 signaux).
+- **`changelog.md`** : nouvelle entrée en tête `## 2026-12-15 — 0 modifiée, 0 nouvelle` avec trois puces de synthèse.
+
+Aucun autre fichier touché.
+OK · édition 2026-12-15 · 103 éditions au total

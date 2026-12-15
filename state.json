@@ -7,7 +7,7 @@
     "delta_cap": 5,
     "history_window": 30
   },
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "today_summary": {
     "changed": 0,
     "new": 0,
@@ -542,29 +542,29 @@
   "sources_today": [
     {
       "id": "src-1",
-      "name": "Monnaie — euro numérique : accord provisoire du 10 décembre déjà intégré, adoption formelle encore à venir, rien de nouveau dans les 48 h (suivi de procédure, pas d'impact)",
-      "date": "2026-12-14",
-      "url": "https://www.consilium.europa.eu/fr/policies/digital-euro/",
-      "title": "Euro numérique : après l'accord provisoire du 10 décembre, prochaines étapes l'adoption formelle des colégislateurs puis la décision d'émission de la BCE",
-      "summary": "Suivi de procédure sans impact. L'accord politique provisoire trouvé le 10 décembre entre le Parlement et le Conseil (présidence irlandaise) sur le cadre législatif de l'euro numérique a déjà été intégré le 13 décembre (euro-num-emission +3, 59 → 62). Sur les dernières 48 h, aucune étape nouvelle : pas d'adoption formelle (vote en plénière du Parlement puis au Conseil), pas de décision propre à la BCE (pilote 2027, lancement visé vers 2029). Les garde-fous agréés (fonctions hors ligne sans accès aux identités par la BCE/BCN, absence de programmabilité dans la loi, méthode de fixation du plafond de détention, renforcement du cours légal du cash dans le même paquet) restent inchangés. Aucun fait matériel nouveau ⇒ euro-num-reglement / euro-num-emission / cash-cap inchangés.",
+      "name": "Monnaie — euro numérique : accord provisoire du 10 décembre déjà intégré, adoption formelle toujours en attente, rien de nouveau dans les 48 h (suivi de procédure, pas d'impact)",
+      "date": "2026-12-15",
+      "url": "https://www.consilium.europa.eu/en/policies/digital-euro/timeline/",
+      "title": "Euro numérique : après l'accord provisoire du 10 décembre, finalisation juridique des textes puis adoption formelle des colégislateurs et décision d'émission de la BCE",
+      "summary": "Suivi de procédure sans impact. L'accord politique provisoire trouvé le 10 décembre entre le Parlement et le Conseil (présidence irlandaise) sur le cadre législatif de l'euro numérique a déjà été intégré le 13 décembre (euro-num-emission +3, 59 → 62). Sur les dernières 48 h, aucune étape nouvelle : les juristes-linguistes doivent encore finaliser les textes avant les votes formels (plénière du Parlement puis Conseil), et la décision d'émission reste propre à la BCE (pilote 2027, lancement visé vers 2029). Les garde-fous agréés (fonctions hors ligne sans accès aux identités par la BCE/BCN, absence de programmabilité dans la loi, méthode de fixation du plafond de détention, acceptation obligatoire des espèces renforcée dans le même paquet) restent inchangés. Aucun fait matériel nouveau ⇒ euro-num-reglement / euro-num-emission / cash-cap inchangés.",
       "affects": []
     },
     {
       "id": "src-2",
       "name": "Surveillance — Chat Control / CSAR 2.0 : échec du trilogue du 8 décembre déjà intégré, dossier renvoyé à 2027, aucune relance (suivi de procédure, pas d'impact)",
-      "date": "2026-12-14",
-      "url": "https://cryptobriefing.com/eu-chat-control-talks-end-without-deal/",
-      "title": "Chat Control 2.0 : discussions achevées sans accord, dérogation au scan volontaire en vigueur jusqu'en 2028",
+      "date": "2026-12-15",
+      "url": "https://cyberinsider.com/eu-chat-control-2-negotiations-end-without-agreement/",
+      "title": "Chat Control 2.0 : négociations achevées sans accord, dossier renvoyé à 2027, dérogation au scan volontaire en vigueur jusqu'en 2028",
       "summary": "Suivi de procédure sans impact. L'échec du 7e trilogue du 8 décembre — Parlement ferme sur le chiffrement de bout en bout et le refus des ordres de détection obligatoires / du scan côté client — a été intégré le 10 décembre (chat-control −3, 40 → 37). Depuis, aucune relance : aucune réunion n'est attendue d'ici fin 2026 et le dossier passera à la présidence lituanienne (puis grecque) en 2027. La dérogation « scan volontaire » (Règl. UE 2026/1881) reste en vigueur jusqu'au 3 avril 2028 et exclut le chiffrement de bout en bout. Aucun fait matériel nouveau dans les dernières 48 h ⇒ chat-control inchangé.",
       "affects": []
     },
     {
       "id": "src-3",
       "name": "Balayage des autres domaines (identité/EUDI, IA/Digital Omnibus, crypto, quantique, énergie, climat, plateformes) — pas de fait matériel",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "url": "https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_fr",
       "title": "Balayage : aucun fait matériel nouveau sur les autres signaux dans les dernières 48 h",
-      "summary": "Suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 (au moins un portefeuille gratuit par État) dans dix jours, déploiement très inégal — moins d'un tiers des États jugés prêts, portefeuille allemand décalé début 2027 —, aucun acte d'exécution nouveau ⇒ eudi-wallet inchangé. IA / Digital Omnibus : le volet IA (Digital Omnibus on AI) est clos — signé le 8 juillet, publié au JOUE le 24 juillet, nouvelles interdictions « nudification »/CSAM applicables depuis le 2 décembre — ; le volet données/vie privée suit son propre parcours (mandat du Conseil du 21 octobre, position du Parlement toujours attendue, aucun trilogue calé) ⇒ ai-act-haut-risque / defence-omnibus inchangés, aucun arrêt CJUE nouveau. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés ; lignes directrices AMLA sur les transferts vers wallets auto-hébergés dues le 10 juillet 2027, aucun projet contraignant publié ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (Quantinuum Helios début décembre, IBM/UChicago ~70 qubits logiques le 3 décembre, « Magne » de Microsoft visé début 2027), très en deçà du seuil cryptographiquement pertinent ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM/FERC (registre des grandes charges effectif depuis le 12 octobre, séance avec les parties prenantes prévue le 15 décembre), procédure, signal non coté. Climat : aucune étude majeure ni décision nouvelle dans les 48 h (étude de modélisation AMOC relayée le 9 décembre déjà ancienne de plusieurs jours, hors fenêtre), issue de la COP31 (close le 22 novembre) déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok (ouverte en janvier) toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.), aucune décision nouvelle ⇒ cotes inchangées.",
+      "summary": "Suivi de procédure sans impact. Identité/EUDI : échéance du 24 décembre 2026 (au moins un portefeuille gratuit par État) dans neuf jours, déploiement très inégal — moins d'un tiers des États jugés prêts, portefeuille allemand décalé début 2027 —, aucun acte d'exécution nouveau ⇒ eudi-wallet inchangé. IA / Digital Omnibus : le volet IA (Digital Omnibus on AI) est clos — signé le 8 juillet, publié au JOUE le 24 juillet, nouvelles interdictions « nudification »/CSAM applicables depuis le 2 décembre — ; le volet données/vie privée suit son propre parcours (mandat du Conseil du 21 octobre, position du Parlement toujours attendue, aucun trilogue calé) ⇒ ai-act-haut-risque / defence-omnibus inchangés, aucun arrêt CJUE nouveau. Crypto/AMLR : application juillet 2027, interdiction des comptes anonymes et des coins privés chez les prestataires régulés ; lignes directrices AMLA sur les transferts vers wallets auto-hébergés dues le 10 juillet 2027, aucun projet contraignant publié ⇒ amlr-art79 inchangé. Quantique : jalons incrémentaux (Quantinuum Helios début décembre, IBM/UChicago ~70 qubits logiques le 3 décembre, « Magne » de Microsoft visé début 2027), très en deçà du seuil cryptographiquement pertinent ⇒ q-day / pqc-plans / cnsa2 inchangés. Énergie/compute : dossier PJM/FERC (registre des grandes charges effectif depuis le 12 octobre, plan d'effacement renvoyé pour révision), procédure, signal non coté. Climat : aucune étude majeure ni décision nouvelle dans les 48 h (étude de modélisation AMOC relayée le 9 décembre hors fenêtre), issue de la COP31 (close le 22 novembre) déjà intégrée ⇒ climat-15 inchangé. Plateformes : enquête DSA X/Grok (ouverte en janvier) toujours en cours, amende DSA de 120 M€ de déc. 2025 en appel (aff. T-113/26 e.a.), aucune décision nouvelle ⇒ cotes inchangées.",
       "affects": []
     }
   ]
