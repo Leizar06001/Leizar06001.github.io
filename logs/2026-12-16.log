@@ -1,0 +1,14 @@
+=== Veille 2026-12-16 : 2026-12-16T03:30:01+01:00 ===
+Warning: this sign-in ends between 2026-12-22 and 2026-12-25 (in 6 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Mise à jour terminée. Résumé :
+
+**Jour calme (mercredi 16 décembre 2026)** — aucun fait matériel dans les dernières 48 h après un balayage de tous les domaines. 0 signal modifié, 0 nouveau, 25 stables.
+
+**`state.json`** : `last_updated` → `2026-12-16` ; `today_summary` déjà tout-calme (0/0, 25 stable, `flat`, « Jour calme ») donc inchangé ; toutes les probabilités laissées en l'état ; `sources_today` entièrement remplacé par 3 sources de suivi (`affects: []`).
+
+**Point du jour** : le 16 décembre était la date un temps envisagée pour l'« ultime trilogue » de l'euro numérique — rendue sans objet par l'accord provisoire anticipé du 10 décembre (déjà intégré le 13 : `euro-num-emission` +3, 59 → 62). Ce n'est donc pas un fait nouveau. Reste la finalisation juridique puis les votes formels. Chat Control (échec du 8 déc. déjà intégré, renvoyé à 2027), EUDI (échéance du 24 déc. dans 8 jours, Allemagne décalée au 2 janv. 2027), Digital Omnibus données, crypto/AMLR, quantique, énergie, climat et plateformes : aucun fait matériel.
+
+**`changelog.md`** : nouvelle entrée en tête `## 2026-12-16 — 0 modifiée, 0 nouvelle`.
+
+JSON validé (strictement valide, 25 signaux). Aucun autre fichier touché.
+OK · édition 2026-12-16 · 104 éditions au total
