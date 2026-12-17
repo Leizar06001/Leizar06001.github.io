@@ -1,0 +1,18 @@
+=== Veille 2026-12-17 : 2026-12-17T03:30:01+01:00 ===
+Warning: this sign-in ends between 2026-12-22 and 2026-12-25 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Mise à jour terminée. Résumé du run du **2026-12-17** (jeudi) :
+
+**Jour calme — aucun fait matériel dans les dernières 48 h, toutes les probabilités inchangées.**
+
+Balayage complet des domaines via sources web ; tout ce qui est actif relève du suivi de procédure déjà intégré :
+- **Euro numérique** : accord provisoire du 10 déc. déjà coté (le 13 déc., `euro-num-emission` 59 → 62) ; aucune étape nouvelle, adoption formelle et décision d'émission BCE toujours en attente.
+- **Chat Control** : échec du trilogue du 8 déc. déjà coté (le 10 déc., `chat-control` 40 → 37) ; dossier renvoyé à 2027, aucune relance.
+- **EUDI** : échéance du 24 déc. dans une semaine, déploiement très inégal, portefeuille allemand visé au 2 janv. 2027 — aucun lancement/acte nouveau.
+- **Digital Omnibus (données), AMLR, quantique, énergie/PJM-FERC, climat, DSA/Grok** : pas de fait matériel ; cotes inchangées.
+
+**Éditions réalisées :**
+- `state.json` : `last_updated` → 2026-12-17 ; `today_summary` inchangé (25 stable, trend `flat`, « Jour calme ») ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, suivi de procédure). JSON validé (25 signaux, 3 sources).
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-17 — 0 modifiée, 0 nouvelle` avec 3 puces.
+
+Aucune probabilité, `prob_history`, `last_change` ni signal n'a été modifié, conformément au garde-fou « pas de mouvement sans fait matériel sourcé ».
+OK · édition 2026-12-17 · 105 éditions au total
