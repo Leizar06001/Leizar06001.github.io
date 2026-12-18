@@ -1,0 +1,18 @@
+=== Veille 2026-12-18 : 2026-12-18T03:30:01+01:00 ===
+Warning: this sign-in ends between 2026-12-22 and 2026-12-25 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Done. Mise à jour du 2026-12-18 terminée.
+
+**Résultat : jour calme (vendredi) — 0 modifiée, 0 nouvelle.**
+
+Balayage des dix domaines : aucun fait matériel nouveau (vote, texte publié, décision de justice, étude majeure, annonce officielle, incident) dans les 48 h. Toutes les probabilités restent inchangées, ancrées sur la veille.
+
+Ce que le balayage a confirmé comme **déjà intégré** (donc sans impact aujourd'hui) :
+- **Euro numérique** : l'accord provisoire du 10 décembre est intégré depuis le 13 (`euro-num-emission` +3, 59→62). Les articles du 17 décembre ne sont que des recaps ; la « 4 à 6 mois » d'un membre du directoire de la BCE est un propos d'anticipation, pas un fait.
+- **Chat Control** : échec du trilogue du 8 décembre intégré le 10 (`chat-control` −3, 40→37) ; dossier renvoyé à 2027, aucune relance.
+- **EUDI** : échéance du 24 décembre à 6 jours, large majorité des 27 en retard ; plaidoyer de presse sur le socle P-256 = opinion, pas un acte.
+- Crypto/AMLR, quantique, énergie, climat, plateformes : statu quo.
+
+Éditions effectuées (et rien d'autre) :
+- `state.json` : `last_updated` → 2026-12-18 ; `today_summary` (flat, « Jour calme », stable 25) ; `sources_today` entièrement remplacé par les 3 sources du jour (toutes `affects: []`, suivi de procédure). JSON validé (25 signaux, 3 sources).
+- `changelog.md` : nouvelle entête `## 2026-12-18 — 0 modifiée, 0 nouvelle` en tête, avec 3 puces sourcées.
+OK · édition 2026-12-18 · 106 éditions au total
