@@ -1,0 +1,15 @@
+=== Veille 2026-12-19 : 2026-12-19T03:30:01+01:00 ===
+Done. Veille mise à jour pour le **2026-12-19** (samedi).
+
+**Résultat : jour calme — 0 signal modifié, 0 nouveau.** Aucune probabilité touchée.
+
+Le balayage des dix domaines (identité, monnaie, surveillance, crypto, IA, quantique, énergie, géopolitique, climat, pouvoir/plateformes) ne fait apparaître aucun **fait matériel** dans les dernières 48 h :
+
+- **Monnaie — euro numérique** : l'accord provisoire du 10 décembre est déjà intégré (+3 le 13 décembre). Aucune étape nouvelle — finalisation juridique puis votes formels à venir, décision d'émission BCE ensuite ; les articles ne font que récapituler des paramètres connus → inchangé.
+- **Surveillance — Chat Control** : échec du trilogue du 8 décembre déjà intégré (−3 le 10 décembre), dossier renvoyé à 2027, dérogation « scan volontaire » jusqu'au 3 avril 2028 → inchangé.
+- **Autres domaines** : EUDI (échéance du 24 décembre dans 5 jours, déploiement en retard, mais aucun acte/lancement nouveau), Digital Omnibus volet données (aucun trilogue calé), AMLR, quantique (jalons sous le seuil cryptographique), PJM/FERC (procédure, non coté), climat (pas d'étude majeure) et plateformes DSA → tous inchangés.
+
+**Éditions effectuées (et rien d'autre) :**
+- `state.json` : `last_updated` → `2026-12-19` ; `today_summary` (flat, « Jour calme ») ; `sources_today` entièrement remplacé par 3 sources du jour (`affects: []`). JSON validé (25 signaux, 3 sources).
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-19 — 0 modifiée, 0 nouvelle` avec 3 puces sourcées.
+OK · édition 2026-12-19 · 107 éditions au total

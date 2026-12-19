@@ -16,3 +16,10 @@ Ce que le balayage a confirmé comme **déjà intégré** (donc sans impact aujo
 - `state.json` : `last_updated` → 2026-12-18 ; `today_summary` (flat, « Jour calme », stable 25) ; `sources_today` entièrement remplacé par les 3 sources du jour (toutes `affects: []`, suivi de procédure). JSON validé (25 signaux, 3 sources).
 - `changelog.md` : nouvelle entête `## 2026-12-18 — 0 modifiée, 0 nouvelle` en tête, avec 3 puces sourcées.
 OK · édition 2026-12-18 · 106 éditions au total
+[main dc59b15] veille 2026-12-18
+ 8 files changed, 616 insertions(+), 21 deletions(-)
+ create mode 100644 logs/2026-12-18.log
+ create mode 100644 posts/veille-2026-12-18.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   eb34931..dc59b15  main -> main
+Publié.
