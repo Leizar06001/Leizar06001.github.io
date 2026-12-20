@@ -1,0 +1,17 @@
+=== Veille 2026-12-20 : 2026-12-20T03:30:01+01:00 ===
+Mise à jour terminée pour le **2026-12-20** (dimanche).
+
+**Résultat : jour calme — 0 modifiée, 0 nouvelle.**
+
+Le balayage des dix domaines sur les dernières 48 h ne fait apparaître **aucun fait matériel** (aucun vote, texte publié, décision de justice, étude majeure, annonce officielle ou incident). Les deux développements structurants récents restent **déjà intégrés** :
+- euro numérique — accord politique provisoire du 10 décembre (intégré le 13 déc., `euro-num-emission` +3, 59 → 62), adoption formelle toujours pendante et sans date confirmée ;
+- Chat Control / CSAR 2.0 — échec du trilogue du 8 décembre (intégré le 10 déc., `chat-control` −3, 40 → 37), dossier renvoyé à 2027.
+
+Les autres signaux (EUDI à J-4 de l'échéance du 24 déc. mais sans acte nouveau, Digital Omnibus volet données, AMLR, quantique, PJM/FERC, climat, DSA X/Grok) n'enregistrent que du suivi de procédure.
+
+**Éditions effectuées (et rien d'autre) :**
+- `state.json` : `last_updated` → `2026-12-20` ; `sources_today` entièrement remplacé par trois sources de suivi (toutes `affects: []`). Le `today_summary` était déjà conforme (0/0, stable 25, trend `flat`, « Jour calme »). JSON validé.
+- `changelog.md` : ajout en tête de l'entrée `## 2026-12-20 — 0 modifiée, 0 nouvelle` avec trois puces de synthèse sourcées.
+
+Aucune probabilité n'a été touchée.
+OK · édition 2026-12-20 · 108 éditions au total
