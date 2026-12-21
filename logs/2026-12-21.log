@@ -1,0 +1,13 @@
+=== Veille 2026-12-21 : 2026-12-21T03:30:01+01:00 ===
+Done. Both files are updated for **2026-12-21** (dimanche), a jour calme :
+
+**`state.json`**
+- `last_updated` → `2026-12-21`
+- `today_summary` inchangé et cohérent : 0 modifiée, 0 nouvelle, 25 stables, `trend` flat, `trend_label` « Jour calme »
+- `sources_today` entièrement remplacé (3 sources datées du 21/12, toutes `affects: []`) : euro numérique (accord du 10 déc. déjà intégré, finalisation juridique en cours — pas de fait matériel), Chat Control (échec du 8 déc. intégré, réunion du rapporteur du 16 déc. sans issue — pas de relance matérielle), et le balayage des autres domaines (EUDI, IA/Digital Omnibus, crypto, quantique, énergie, climat, plateformes)
+- JSON validé : strictement valide, 25 signaux, aucune cote touchée
+
+**`changelog.md`** : nouvelle entrée en tête `## 2026-12-21 — 0 modifiée, 0 nouvelle` avec trois puces (jour calme, euro numérique, suivi de procédure des autres domaines) et leurs sources.
+
+Aucun fait déclencheur matériel dans les 48 h : toutes les probabilités restent ancrées sur la veille. Je n'ai touché ni à `build.py`, ni à `style.css`, ni aux pages HTML.
+OK · édition 2026-12-21 · 109 éditions au total
