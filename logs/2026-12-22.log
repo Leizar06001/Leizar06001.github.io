@@ -1,0 +1,9 @@
+=== Veille 2026-12-22 : 2026-12-22T03:30:02+01:00 ===
+Both files are updated. Summary of today's run (2026-12-22, lundi) :
+
+- **Jour calme** — aucun fait matériel déclencheur dans les 48 h. Toutes les probabilités restent **inchangées** (0 modifiée, 0 nouvelle, 25 stables, tendance *flat*, `trend_label` = « Jour calme »).
+- **Point de vigilance du jour** : l'échéance EUDI du **24 décembre** est à 48 h ; déploiement très inégal (large majorité des 27 en retard), mais **aucun acte d'exécution ni lancement national nouveau** → `eudi-wallet` / `eudi-prive` inchangés.
+- Tout le reste relève du **suivi de procédure sans impact** : euro numérique (accord du 10 déc. déjà intégré, finalisation juridique en cours), Chat Control (échec du 8 déc. déjà intégré, pas de relance), Digital Omnibus volet données en commissions, AMLR (application 2027), jalons quantiques incrémentaux, PJM/FERC, climat, DSA X/Grok.
+
+`state.json` : `last_updated` → 2026-12-22 et `sources_today` entièrement remplacé par 3 sources du jour (`affects: []`). JSON vérifié valide (25 signaux, 3 sources). Une entrée a été ajoutée en tête de `changelog.md`. Aucun autre fichier touché.
+OK · édition 2026-12-22 · 110 éditions au total
