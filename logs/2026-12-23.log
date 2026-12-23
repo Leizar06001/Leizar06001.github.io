@@ -1,0 +1,15 @@
+=== Veille 2026-12-23 : 2026-12-23T03:30:01+01:00 ===
+Mise à jour terminée pour le **2026-12-23** (mercredi, veille de l'échéance EUDI).
+
+**Résultat : jour calme — 0 modifiée, 0 nouvelle.** Aucun fait matériel déclencheur dans les dernières 48 h après balayage de tous les domaines ; toutes les probabilités restent inchangées (ancrage respecté, aucun mouvement).
+
+Ce que j'ai vérifié et pourquoi rien ne bouge :
+- **EUDI** — échéance du 24 déc. demain, déploiement très inégal, mais aucun acte d'exécution ni lancement national nouveau → inchangé.
+- **Euro numérique** — accord du 10 déc. déjà intégré le 13 déc. (`euro-num-emission` +3) ; finalisation juridique sans date de vote → inchangé.
+- **Chat Control** — échec du 7e trilogue (8 déc.) déjà intégré le 10 déc. (`chat-control` −3) ; aucune relance → inchangé.
+- **Quantique / AI Act-Omnibus / crypto-AMLR / énergie (PJM) / climat / plateformes** — jalons incrémentaux ou dossiers déjà reflétés, aucun déclencheur → inchangés.
+
+Éditions effectuées (et rien d'autre) :
+- `state.json` : `last_updated` → `2026-12-23` ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, traçage du jour calme) ; `today_summary` déjà correct (25 stable, `flat`, « Jour calme »). JSON validé.
+- `changelog.md` : nouvelle entrée en tête `## 2026-12-23 — 0 modifiée, 0 nouvelle` avec 3 puces sourcées.
+OK · édition 2026-12-23 · 111 éditions au total

@@ -7,3 +7,10 @@ Both files are updated. Summary of today's run (2026-12-22, lundi) :
 
 `state.json` : `last_updated` → 2026-12-22 et `sources_today` entièrement remplacé par 3 sources du jour (`affects: []`). JSON vérifié valide (25 signaux, 3 sources). Une entrée a été ajoutée en tête de `changelog.md`. Aucun autre fichier touché.
 OK · édition 2026-12-22 · 110 éditions au total
+[main b345fc7] veille 2026-12-22
+ 8 files changed, 611 insertions(+), 25 deletions(-)
+ create mode 100644 logs/2026-12-22.log
+ create mode 100644 posts/veille-2026-12-22.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   7d58b55..b345fc7  main -> main
+Publié.
