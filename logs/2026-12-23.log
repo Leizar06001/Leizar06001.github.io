@@ -13,3 +13,10 @@ Ce que j'ai vérifié et pourquoi rien ne bouge :
 - `state.json` : `last_updated` → `2026-12-23` ; `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, traçage du jour calme) ; `today_summary` déjà correct (25 stable, `flat`, « Jour calme »). JSON validé.
 - `changelog.md` : nouvelle entrée en tête `## 2026-12-23 — 0 modifiée, 0 nouvelle` avec 3 puces sourcées.
 OK · édition 2026-12-23 · 111 éditions au total
+[main 58bf4aa] veille 2026-12-23
+ 8 files changed, 610 insertions(+), 18 deletions(-)
+ create mode 100644 logs/2026-12-23.log
+ create mode 100644 posts/veille-2026-12-23.html
+To github.com:Leizar06001/Leizar06001.github.io.git
+   b345fc7..58bf4aa  main -> main
+Publié.

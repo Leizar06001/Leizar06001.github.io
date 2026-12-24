@@ -1,0 +1,13 @@
+=== Veille 2026-12-24 : 2026-12-24T03:30:01+01:00 ===
+Both files are updated. Summary of today's veille run (**2026-12-24**):
+
+**Résultat : jour calme — 0 signal modifié, 0 nouveau, toutes les probabilités inchangées.**
+
+Le fait marquant du jour est l'**échéance légale EUDI du 24 décembre** (au moins un portefeuille d'identité numérique gratuit par État membre). Mais cette date était fixée de longue date par les actes d'exécution entrés en vigueur le 24 décembre 2024 : c'est un **jalon connu et anticipé, pas un fait déclencheur matériel**. Aucun acte d'exécution, aucun lancement national nouveau ni annonce officielle dans les 48 h ; déploiement toujours très inégal (estimation « 24 sur 27 » en retard, « d-you » allemand visé au 2 janvier 2027).
+
+Ce que j'ai fait :
+- **`state.json`** : `last_updated` → `2026-12-24` ; `today_summary` recalculé (changed 0 / new 0 / up 0 / down 0 / stable 25 / trend `flat` / `trend_label` « Échéance EUDI », 13 car.) ; **statut de `eudi-wallet` actualisé** pour acter l'arrivée de l'échéance (cote inchangée, signal non coté) ; `sources_today` entièrement remplacé par 3 sources du jour (EUDI, euro numérique, balayage), toutes `affects: []`. JSON validé (strictement valide, 25 signals).
+- **`changelog.md`** : nouvelle entête `## 2026-12-24 — 0 modifiée, 0 nouvelle` en tête, avec 3 puces (échéance EUDI, jour calme, suivi de procédure par domaine).
+
+Aucune autre probabilité n'a été touchée, conformément aux garde-fous (pas de fait matériel sourcé dans la fenêtre 48 h).
+OK · édition 2026-12-24 · 112 éditions au total
