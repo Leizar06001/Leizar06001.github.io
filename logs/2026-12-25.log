@@ -1,0 +1,8 @@
+=== Veille 2026-12-25 : 2026-12-25T03:30:01+01:00 ===
+Both files are updated and verified. Summary of today's run (2026-12-25) :
+
+- **Aucun fait matériel** dans les 48 h — jour de Noël, institutions UE et US fermées. Balayage complet des domaines effectué (identité, monnaie, surveillance, crypto, IA, quantique, énergie, climat, plateformes) : les seuls mouvements récents (échéance EUDI du 24 déc., accord euro numérique du 10 déc., échec Chat Control du 8 déc.) étaient déjà intégrés.
+- **Aucune probabilité modifiée** — ancrage respecté, 25 signaux stables.
+- `state.json` : `last_updated` → `2026-12-25`, `trend_label` → « Trêve de Noël », `sources_today` entièrement remplacé par 3 sources du jour (toutes `affects: []`, traçant la journée calme). JSON validé.
+- `changelog.md` : nouvelle entête `## 2026-12-25 — 0 modifiée, 0 nouvelle` avec 3 puces.
+OK · édition 2026-12-25 · 113 éditions au total
